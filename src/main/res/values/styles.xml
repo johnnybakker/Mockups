@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sectiekoppen -->
+    <style name="AtakSectionTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/atak_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Cards / panelen -->
+    <style name="AtakCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Standaard invoerveld -->
+    <style name="AtakInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:textColor">@color/atak_text_primary</item>
+        <item name="android:textColorHint">@color/atak_text_hint</item>
+    </style>
+
+    <!-- Primaire bevestigknop -->
+    <style name="AtakButtonPrimary">
+        <item name="android:layout_height">46dp</item>
+        <item name="android:background">@drawable/selector_btn_confirm</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/atak_text_primary</item>
+    </style>
+
+    <!-- Secundaire knop (Annuleren / Wissen) -->
+    <style name="AtakButtonSecondary">
+        <item name="android:layout_height">46dp</item>
+        <item name="android:backgroundTint">@color/atak_btn_secondary_bg</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/atak_text_primary</item>
+    </style>
+
+    <!-- Besluitknoppen (RadioButtons) -->
+    <style name="AtakDecisionButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AtakDecisionButton.Accept">
+        <item name="android:background">@drawable/selector_radio_accept</item>
+        <item name="android:textColor">@color/atak_accept_text</item>
+    </style>
+
+    <style name="AtakDecisionButton.Reject">
+        <item name="android:background">@drawable/selector_radio_reject</item>
+        <item name="android:textColor">@color/atak_reject_text</item>
+    </style>
+</resources>
