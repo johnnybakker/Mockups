@@ -1,39 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ATAK donker / hoog-contrast palet -->
-    <color name="atak_bg_root">#141815</color>
-    <color name="atak_bg_header">#1F2620</color>
-    <color name="atak_bg_card">#1A201B</color>
-    <color name="atak_bg_input">#111512</color>
-    <color name="atak_bg_canvas">#0E120F</color>
-    <color name="atak_bg_reject_panel">#231919</color>
-    <color name="atak_bg_reject_input">#151010</color>
+    <!-- Neutrale donkergrijze / leisteen ATAK-kleuren -->
+    <color name="atak_bg_root">#16191D</color>
+    <color name="atak_bg_header">#1F242A</color>
+    <color name="atak_bg_card">#24292E</color>
+    <color name="atak_bg_card_elevated">#2D333B</color>
+    <color name="atak_bg_input">#1A1E23</color>
+    <color name="atak_bg_canvas">#121519</color>
+    <color name="atak_bg_reject_panel">#2A2022</color>
+    <color name="atak_bg_reject_input">#1B1517</color>
 
-    <color name="atak_border_subtle">#334035</color>
-    <color name="atak_border_accept">#4E7A52</color>
+    <!-- Randen -->
+    <color name="atak_border_subtle">#444C56</color>
+    <color name="atak_border_neutral">#57606A</color>
+    <color name="atak_border_accept">#4E7A5B</color>
     <color name="atak_border_reject">#8A4747</color>
-    <color name="atak_border_accent">#C5A852</color>
 
-    <color name="atak_text_primary">#E6ECE6</color>
-    <color name="atak_text_secondary">#9FB0A1</color>
-    <color name="atak_text_hint">#758577</color>
-    <color name="atak_text_reject_label">#E3B3B3</color>
-    <color name="atak_text_reject_hint">#9A7C7C</color>
+    <!-- Tekstkleuren -->
+    <color name="atak_text_primary">#E6EDF3</color>
+    <color name="atak_text_secondary">#9BA3B4</color>
+    <color name="atak_text_hint">#768390</color>
+    <color name="atak_text_reject_label">#E3B8B8</color>
+    <color name="atak_text_reject_hint">#9E8285</color>
 
-    <color name="atak_badge_neutral_bg">#2A352B</color>
-    <color name="atak_badge_neutral_text">#C8D6C9</color>
+    <!-- Badges -->
+    <color name="atak_badge_neutral_bg">#2D333B</color>
+    <color name="atak_badge_neutral_text">#CDD9E5</color>
 
-    <color name="atak_accept_bg">#233324</color>
-    <color name="atak_accept_bg_selected">#2F4A31</color>
-    <color name="atak_accept_text">#DDF2DE</color>
+    <!-- Besluitknoppen -->
+    <color name="atak_accept_bg">#232B27</color>
+    <color name="atak_accept_bg_selected">#2E4738</color>
+    <color name="atak_accept_text">#DCEEE2</color>
 
-    <color name="atak_reject_bg">#2A1D1D</color>
-    <color name="atak_reject_bg_selected">#4A2626</color>
-    <color name="atak_reject_text">#F4D3D3</color>
+    <color name="atak_reject_bg">#2B2123</color>
+    <color name="atak_reject_bg_selected">#4B2A2A</color>
+    <color name="atak_reject_text">#F3D7D7</color>
 
-    <color name="atak_btn_secondary_bg">#2A332B</color>
-    <color name="atak_btn_confirm_bg">#6D5D2E</color>
-    <color name="atak_btn_disabled_bg">#252B26</color>
-    <color name="atak_btn_disabled_text">#6E7B70</color>
-    <color name="atak_signature_stroke">#FFFFFF</color>
+    <!-- Knoppen & handtekening -->
+    <color name="atak_btn_secondary_bg">#373E47</color>
+    <color name="atak_btn_confirm_bg">#4B5563</color>
+    <color name="atak_btn_disabled_bg">#252A30</color>
+    <color name="atak_btn_disabled_text">#6E7681</color>
+    <color name="atak_signature_stroke">#F0F6FC</color>
 </resources>
