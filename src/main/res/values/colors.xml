@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ATAK donker / hoog-contrast palet -->
+    <color name="atak_bg_root">#141815</color>
+    <color name="atak_bg_header">#1F2620</color>
+    <color name="atak_bg_card">#1A201B</color>
+    <color name="atak_bg_input">#111512</color>
+    <color name="atak_bg_canvas">#0E120F</color>
+    <color name="atak_bg_reject_panel">#231919</color>
+    <color name="atak_bg_reject_input">#151010</color>
+
+    <color name="atak_border_subtle">#334035</color>
+    <color name="atak_border_accept">#4E7A52</color>
+    <color name="atak_border_reject">#8A4747</color>
+    <color name="atak_border_accent">#C5A852</color>
+
+    <color name="atak_text_primary">#E6ECE6</color>
+    <color name="atak_text_secondary">#9FB0A1</color>
+    <color name="atak_text_hint">#758577</color>
+    <color name="atak_text_reject_label">#E3B3B3</color>
+    <color name="atak_text_reject_hint">#9A7C7C</color>
+
+    <color name="atak_badge_neutral_bg">#2A352B</color>
+    <color name="atak_badge_neutral_text">#C8D6C9</color>
+
+    <color name="atak_accept_bg">#233324</color>
+    <color name="atak_accept_bg_selected">#2F4A31</color>
+    <color name="atak_accept_text">#DDF2DE</color>
+
+    <color name="atak_reject_bg">#2A1D1D</color>
+    <color name="atak_reject_bg_selected">#4A2626</color>
+    <color name="atak_reject_text">#F4D3D3</color>
+
+    <color name="atak_btn_secondary_bg">#2A332B</color>
+    <color name="atak_btn_confirm_bg">#6D5D2E</color>
+    <color name="atak_btn_disabled_bg">#252B26</color>
+    <color name="atak_btn_disabled_text">#6E7B70</color>
+    <color name="atak_signature_stroke">#FFFFFF</color>
+</resources>

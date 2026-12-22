@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_review_title">PLUGIN: INSPECTIE &amp; OVERDRACHT</string>
+    <string name="form_status_review">[ IN REVIEW ]</string>
+    <string name="form_overview_title">FORMULIER OVERZICHT</string>
+    <string name="form_decision_title">BESLUIT / ACTIE</string>
+    <string name="form_accept">✓ ACCEPTEREN</string>
+    <string name="form_reject">✕ AFWIJZEN</string>
+    <string name="form_signer_hint">Naam / rang akkoordgever</string>
+    <string name="form_signature_label">HANDTEKENING</string>
+    <string name="form_clear_signature">Wissen</string>
+    <string name="form_reject_reason_label">REDEN VAN AFWIJZING</string>
+    <string name="form_reject_comment_hint">Toelichting / ontbrekende gegevens...</string>
+    <string name="form_cancel">Annuleren</string>
+    <string name="form_confirm">Bevestigen</string>
+    <string name="form_close">Sluiten</string>
+</resources>
